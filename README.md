@@ -2,7 +2,7 @@
 
 A lightweight Flutter application that wraps the YouTube mobile web experience in a clean, dark-themed native shell. Built as a learning project to demonstrate WebView integration, feature-based architecture, and Material 3 theming in Flutter.
 
-<img width="400" height="466" alt="YouTube Lite Screenshot" src=" https://github.com/jibonbd124/youtube_lite/issues/1#issue-4972985738" />
+<img width="400" height="466" alt="YouTube Lite Screenshot" src="https://private-user-images.githubusercontent.com/115394415/626569406-53faa73b-41e0-411a-959b-3003a92d5178.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODQ5MzY5MDEsIm5iZiI6MTc4NDkzNjYwMSwicGF0aCI6Ii8xMTUzOTQ0MTUvNjI2NTY5NDA2LTUzZmFhNzNiLTQxZTAtNDExYS05NTliLTMwMDNhOTJkNTE3OC5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MDcyNCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjA3MjRUMjM0MzIxWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YTkwOGQyMmFmNjVlM2Y5MzRmY2YwNDlhMWFkMzA2ZjEyOThjOGExZTk5OWI4MmNiZWM2NGZmYWZmNjI1MzgzOCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGanBlZyJ9.4euAto4K4D9zrdEvAKGKCdI0XQfo1dyDHHSJlx8Y3v4" />
 
 ## Features
 
